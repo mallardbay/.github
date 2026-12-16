@@ -1,33 +1,26 @@
-## Preflight checklist 🚀
+## At a glance
 
-**1. What this MR does/why we need it?**
+- **Risk:** Low | Medium | High (name the item that sets it; High always needs a human reviewer)
+- **Needs a reviewer to:** <the one decision or check only a person can give, or "Nothing">
+- **Verified at:** `<short head SHA>`
 
--   TODO
+## Why
 
-**2. What ticket does this PR address?**
+<the problem or goal, in a sentence or two; link the plan or issue when there is one>
 
--   TODO
+## What changes
 
-**3. Screenshots, clips, demo links etc**
+- <behavior change, by area; not a file list>
 
--   TODO
+## Risk and rollout
 
-**4. Additional info, requirements, etc**
+<None, or what breaks or changes access (roles, plans, tenants, released mobile versions), the order to ship it in, and how to roll it back>
 
--   TODO
+## Verification
 
-**5. Before you request a review, make sure that**
+- <checks run and their result: tests, lint/types, size budgets>
+- <runtime check: environment, account/role, flow exercised; screenshots or ui-proof for visible changes>
 
--   You self reviewed this PR and left comments where needed to speed the review process
--   Your code is [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
--   Your code easy to understand. Leave comments explaning logic that might harder to understand
--   You have split complex functions/components into smaller ones
--   You moved logic that can be shared across the app to shared helpers/components
--   Your naming conventions make sense. Use descriptive names
--   There's no conflicts with target branch
--   Build has passed
--   You added tests for new code. Complex logic or core logic needs different scenarios
--   This PR is small. Large PRs need to be split into smaller ones. More to come here soon...
--   SonarCloud quality gate passed
+## Not verified / follow-ups
 
-**_Remember that this MR is your baby, and you're responsible for making sure it's merged_**
+<what was not checked and why, and out-of-scope findings; "None">
